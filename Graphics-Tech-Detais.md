@@ -4,7 +4,7 @@ Clustered forward shading
 -------------------------
 Dagon uses forward rendering. The master branch implements clustered forward shading, which is a state-of-the-art technique to render large numbers of dynamic lights in a forward pipeline. 
 
-A given portion of 3D space (the domain) is splitted up to a number of tiles (clusters). Currently Dagon splits the domain only along the world-space XZ plane (frustum-based solutions also exist, which use eye-space tiling). Any cluster can handle up to some fixed number of lights. 
+A given portion of 3D space (the domain) is splitted up to a number of tiles (clusters). Currently Dagon splits the domain only along the world-space XZ plane (frustum-based solutions also exist, which use eye-space tiling). Any cluster can handle up to 32 lights. 
 
 Actual light attributes (positions, colors, radii, etc) are stored in floating-point texture, an Nx4 table, where N is a maximum possible number of lights. To read lights in the shader, two additional buffers are used. The first is an index buffer, an 1D texture that stores light indices per cluster (the indices point to columns in aforementioned light attribute table). The second buffer is a slice buffer, a 2D texture, each pixel of which corresponds to a cluster and stores index buffer offset and a number of lights for that cluster. Offset and number of lights are packed into one 32-bit integer (so there are maximum 65535 clusters and 65535 lights per cluster, though the real situations will never come close to this theoretical limit - for example, Dagon uses 10000 clusters and 32 lights per cluster).
 
