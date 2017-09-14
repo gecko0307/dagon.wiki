@@ -1,4 +1,4 @@
-This is a brief description of Dagon's graphics tech. The text applies to OpenGL 3.3 version of the engine and, partially, to the master branch.
+This is a brief description of Dagon's graphics tech. It applies to OpenGL 3.3 version of the engine and, partially, to the master branch.
 
 Clustered forward shading
 -------------------------
