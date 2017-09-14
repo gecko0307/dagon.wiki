@@ -2,7 +2,7 @@ This is a rationale of Dagon's graphics tech. The text applies to OpenGL 3.3 ver
 
 Clustered forward shading
 -------------------------
-Dagon uses forward rendering. The master branch implements clustered forward rendering, which is a state-of-the-art technique to render large numbers of dynamic lights in a forward pipeline. 
+Dagon uses forward rendering. The master branch implements clustered forward shading, which is a state-of-the-art technique to render large numbers of dynamic lights in a forward pipeline. 
 
 A given portion of 3D space (the domain) is splitted up to a number of tiles (clusters). Currently Dagon splits the domain only along the world-space XZ plane (frustum-based solutions also exist, which use eye-space tiling). Any cluster can handle up to some fixed number of lights. 
 
