@@ -1,4 +1,4 @@
-This is a brief description of Dagon's graphics tech. It applies to OpenGL 3.3 version of the engine and, partially, to the master branch.
+This is a brief description of Dagon's graphics tech. It applies to OpenGL 3.3 version of the engine.
 
 Clustered forward shading
 -------------------------
@@ -12,7 +12,7 @@ These two buffers are filled on the CPU side. For each point light, the engine s
 
 The fragment shader then maps the world position of a fragment to a cluster via a slice buffer (because slice buffer is a texture, automatic nearest-neighbour interpolation is used for this, which makes cluster fetching pretty fast). This gives us an index buffer offset and a number of lights. Knowing them, we can then read light attibutes and compute shading as usual.
 
-GPU part of this technique has very little overhead compared to classic per-object lights approach. On the other hand, some CPU overhead is imposed by buffer updating code, but it is only necessary when lights move or change radius. For static lights CPU overhead is zero.
+GPU part of this technique has very little overhead compared to classic per-object lights approach. On the other hand, some CPU overhead is imposed by buffer updating code, but it is only necessary when lights move or change radius. When lights are static, CPU overhead is zero.
 
 Another drawback is limited radius of lights (e.g., all point lights treated as light volumes), which is more or less serious simplification of how light behaves in reality. Attenuation model for a light volume cannot be physically correct. Nevertheless, the visual effect is very convincing, and it's worth noting that deferred pipeline has the same restriction.
 
