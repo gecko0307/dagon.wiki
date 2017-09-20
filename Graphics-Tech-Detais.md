@@ -20,7 +20,7 @@ Spherical Area Lights
 ---------------------
 Area lights are an interesting topic that is given much attention recently. They provide more realistic and physically correct approximation of real-world lights than traditional point light sources. An area light is a polygonal or volumetric shape that emits light from its surface. Such lights are useful to represent ball lamps, fluorescent tubes, LED panels, etc.
 
-Dagon supports spherical area lights, which are easiest to implement. Spherical area lights can be seen as direct generalization of point lights. They have a position and a radius. For a given point on  a surface, instead of a vector to the center of the light, a vector to the closest point on a sphere is used to evaluate BRDF. Then the lighting is computed as usual using standard Blinn-Phong and Lambert models. 
+Dagon supports spherical area lights, which are easiest to implement and cheapest for real-time rendering. Spherical area lights can be seen as direct generalization of point lights. They have a position and a radius. For a given point on  a surface, instead of a vector to the center of the light, a vector to the closest point on a sphere is used to evaluate BRDF. Then the lighting is computed as usual using standard Blinn-Phong and Lambert models. 
 
 Dagon's built-in clustered renderer treats all point lights as spherical area lights - if the light has zero radius, it becomes classic point light.
 
