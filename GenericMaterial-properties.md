@@ -1,4 +1,4 @@
-diffuse - in non-PBR pipeline this is a usual diffuse color, in PBR - albedo color. The alpha channel defines surface transparency.
+diffuse - diffuse (albed)o color. The alpha channel defines surface transparency.
 
 emission - self-illumination color.
 
