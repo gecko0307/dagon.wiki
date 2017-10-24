@@ -1,6 +1,6 @@
 This is a brief description of Dagon's graphics tech.
 
-Clustered forward shading
+Clustered Forward Shading
 -------------------------
 Dagon uses forward rendering and implements clustered shading, which is a state-of-the-art technique to render large numbers of dynamic lights in a forward pipeline. 
 
