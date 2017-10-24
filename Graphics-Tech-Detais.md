@@ -14,6 +14,8 @@ The fragment shader then maps the world position of a fragment to a cluster via 
 
 GPU part of this technique has very little overhead compared to classic per-object lights approach. CPU overhead  imposed by buffer updating code is much smaller comparing to classic approach (sorting all lights by distance for each object) - complexity of a CPU part is always O(n).
 
+Of course, fixed nature of buffers imply that only a portion of the world can be affected by lights. A practical solution is to have cluster grid always centered to camera: this way you can have thousands of lights, but only nearest ones are taken into account. Distant lights that don't fit in the grid can be rendered as billboards.
+
 The most serious drawback is limited radius of lights (e.g., all point lights treated as light volumes), which is more or less serious simplification of how light behaves in reality. Attenuation model for a light volume cannot be physically correct. Nevertheless, the visual effect is usually very convincing, and it's worth noting that deferred pipeline has the same restriction.
 
 Spherical Area Lights
