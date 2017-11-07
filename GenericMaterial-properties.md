@@ -1,4 +1,4 @@
-diffuse - diffuse (albed)o color. The alpha channel defines surface transparency.
+diffuse - diffuse color (albedo). The alpha channel defines surface transparency.
 
 emission - self-illumination color.
 
