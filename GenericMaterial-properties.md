@@ -2,9 +2,9 @@
 
 `emission` - self-illumination color.
 
-`roughness` - roughness of a surface. In non-PBR pipeline it defines specular highlight smoothness.
+`roughness` - roughness of a surface.
 
-`metallic` - in PBR pipeline defines metallicity of a surface.
+`metallic` - metallicity of a surface.
 
 `normal` - per-pixel normal of a surface in tangent space.
 
