@@ -1,3 +1,5 @@
 1. [[Simple Application|Tutorial 1. Simple Application]]
 2. [[Textures|Tutorial 2. Textures]]
-3. [[Normal mapping|Tutorial 3. Normal Mapping]]
+3. [[Normal maps|Tutorial 3. Normal Maps]]
+4. [[Light Sources|Tutorial 4. Light Sources]]
+5. [[Environment Maps|Tutorial 5. Environment Maps]]
