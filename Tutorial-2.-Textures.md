@@ -1,4 +1,4 @@
-You definitely want to load textures and apply them to materials. This is very easy. Add a `TextureAsset` to your scene:
+You'll definitely want to load textures and apply them to materials. This is very easy. Add a `TextureAsset` to your scene:
 ```d
 class TestScene: BaseScene3D
 {
