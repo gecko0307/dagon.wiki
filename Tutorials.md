@@ -1,2 +1,2 @@
 1. [[Simple Application|Tutorial 1. Simple Application]]
-2. (TODO)
+2. [[Textures|Tutorial 2. Textures]]
