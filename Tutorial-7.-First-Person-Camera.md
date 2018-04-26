@@ -1,6 +1,6 @@
 First Person Camera
 -------------------
-To make, for example, a first person shooter, an appropriate `View` object should be used. Dagon has built-in `FirstPersonView` to make life easier.
+To make, for example, a first person shooter, an appropriate `View` object should be used. Dagon has such an object - `FirstPersonView`.
 ```d
 auto eCamera = createEntity3D();
 eCamera.position = Vector3f(5.0f, 2.0f, 0.0f);
