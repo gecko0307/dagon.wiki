@@ -35,3 +35,4 @@ eSky.material = matSky;
 eSky.drawable = aSkySphere.mesh;
 eSky.scaling = Vector3f(100.0f, 100.0f, 100.0f);
 ```
+![](https://www.dropbox.com/s/i4366d7owda1abp/hdr.jpg?raw=1)
