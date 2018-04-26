@@ -28,7 +28,7 @@ override void onLogicsUpdate(double dt)
 {
     cameraMovement(dt);
 }
-
+```
 `onLogicsUpdate` is called in fixed rate (60 times per second by default, so `dt` equals `1.0 / 60.0`). If you want to deal with real-time update, override `onUpdate` method.
 
 You may also want to listen to Escape key press, so that the user can easily close the application:
