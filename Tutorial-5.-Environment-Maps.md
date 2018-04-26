@@ -22,7 +22,7 @@ override void onAllocate()
 ```
 This code assumes `data/envmap.hdr` is an equirectangular environment map in Radiance RGBE (HDR) format.
 
-![](https://www.dropbox.com/s/i7k9mzdllyva3qh/envmap.jpg?dl=0)
+![](https://www.dropbox.com/s/i7k9mzdllyva3qh/envmap.jpg?raw=1)
 
 To actually see the map at the background, you should create a sky. Dagon curently doesn't have a built-in sky object, but it provides a material backend for it:
 ```d
