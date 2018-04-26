@@ -3,3 +3,5 @@
 3. [[Normal maps|Tutorial 3. Normal Maps]]
 4. [[Light Sources|Tutorial 4. Light Sources]]
 5. [[Environment Maps|Tutorial 5. Environment Maps]]
+6. [[PBR|Tutorial 6. PBR]]
+7. [[First Person Camera|Tutorial 7. First Person Camera]]
