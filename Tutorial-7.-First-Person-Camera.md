@@ -11,7 +11,7 @@ view = fpview;
 Now the user can rotate the camera with mouse, but can't move. Let's add some keyboard input: 
 
 ```d
-void cameraMovement(double dt)
+void cameraControl(double dt)
 {
     Vector3f forward = fpview.camera.characterMatrix.forward;
     Vector3f right = fpview.camera.characterMatrix.right; 
@@ -26,7 +26,7 @@ void cameraMovement(double dt)
     
 override void onLogicsUpdate(double dt)
 {
-    cameraMovement(dt);
+    cameraControl(dt);
 }
 ```
 `onLogicsUpdate` is called with fixed rate (60 times per second by default, so `dt` equals `1.0 / 60.0`). If you want to use fully real-time update, override `onUpdate` method.
