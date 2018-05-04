@@ -2,7 +2,7 @@ On previous tutorial, we have used Dagon's built-in sky object to show an enviro
 
 ![](https://www.dropbox.com/s/5ufo8udc1d08sca/sky.jpg?raw=1)
 
-You can use `environment` object to control sun position:
+You can use `environment` object to control sun rotation:
 ```d
 float sunPitch = -45.0f;
 float sunTurn = 10.0f;
