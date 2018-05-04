@@ -5,3 +5,4 @@
 5. [[Environment Maps|Tutorial 5. Environment Maps]]
 6. [[PBR|Tutorial 6. PBR]]
 7. [[First Person Camera|Tutorial 7. First Person Camera]]
+8. [[Procedural Sky|Tutorial 8. Procedural Sky]]
