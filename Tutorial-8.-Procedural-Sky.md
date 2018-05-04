@@ -27,4 +27,5 @@ override void onLogicsUpdate(double dt)
 ![](https://www.dropbox.com/s/tpdvi4gnv3lol9e/dawn.jpg?raw=1)
 
 The same scene can look quite different when using procedural sky and an environment map. The following is a comparison between the two:
+
 ![](https://www.dropbox.com/s/atf86mvebnqzg13/env-compare.jpg?raw=1)
