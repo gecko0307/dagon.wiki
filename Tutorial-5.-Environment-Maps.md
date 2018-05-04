@@ -24,17 +24,8 @@ This code assumes `data/envmap.hdr` is an equirectangular environment map in Rad
 
 ![](https://www.dropbox.com/s/i7k9mzdllyva3qh/envmap.jpg?raw=1)
 
-To actually see the map at the background, you should create a sky. Dagon curently doesn't have a built-in sky object, but it provides a material backend for it:
+To actually see the map at the background, you should create a sky:
 ```d
-auto skyMatBackend = New!SkyBackend(assetManager);
-auto matSky = createMaterial(skyMatBackend);
-matSky.depthWrite = false;
-        
-auto eSky = createEntity3D();
-eSky.attach = Attach.Camera;
-eSky.castShadow = false;
-eSky.material = matSky;
-eSky.drawable = aSkySphere.mesh;
-eSky.scaling = Vector3f(100.0f, 100.0f, 100.0f);
+auto eSky = createSky();
 ```
 ![](https://www.dropbox.com/s/i4366d7owda1abp/hdr.jpg?raw=1)
