@@ -7,9 +7,8 @@ You can use `environment` object to change the day time:
 float sunPitch = -45.0f;
 float sunTurn = 10.0f;
 
-override void onLogicsUpdate(double dt)
+void sunControl(double dt)
 {
-    // Sun control
     if (eventManager.keyPressed[KEY_DOWN]) sunPitch += 30.0f * dt;
     if (eventManager.keyPressed[KEY_UP]) sunPitch -= 30.0f * dt;
     if (eventManager.keyPressed[KEY_LEFT]) sunTurn += 30.0f * dt;
@@ -17,8 +16,12 @@ override void onLogicsUpdate(double dt)
     environment.sunRotation = 
         rotationQuaternion(Axis.y, degtorad(sunTurn)) * 
         rotationQuaternion(Axis.x, degtorad(sunPitch));
-    
-    cameraMovement(dt);
+}
+
+override void onLogicsUpdate(double dt)
+{
+    sunControl(dt);
+    cameraControl(dt);
 }
 ```
 ![](https://www.dropbox.com/s/tpdvi4gnv3lol9e/dawn.jpg?raw=1)
