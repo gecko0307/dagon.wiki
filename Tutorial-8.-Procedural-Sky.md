@@ -1,4 +1,4 @@
-On previous tutorial, we have created Dagon's built-in sky object to show an environment map at the background. If you don't define an environment map, the engine will render procedural sky instead:
+On previous tutorial, we have used Dagon's built-in sky object to show an environment map at the background. If you don't define an environment map, the engine will render procedural sky instead:
 
 ![](https://www.dropbox.com/s/5ufo8udc1d08sca/sky.jpg?raw=1)
 
