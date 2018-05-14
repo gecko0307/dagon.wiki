@@ -11,6 +11,6 @@ lensDistortion.dispersion = 0.2;
 
 antiAliasing.enabled = true;
 ```
-This is how the game will look like with all filters on:
+This is how the game may look like with all filters on:
 
 ![](https://www.dropbox.com/s/v1asklo9tialmm8/postprocessing.jpg?raw=1)
