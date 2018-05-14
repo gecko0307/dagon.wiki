@@ -8,3 +8,4 @@ Warning: these tutorials apply to recent Dagon functionality which may be unavai
 6. [[PBR|Tutorial 6. PBR]]
 7. [[First Person Camera|Tutorial 7. First Person Camera]]
 8. [[Procedural Sky|Tutorial 8. Procedural Sky]]
+8. [[Post-processing|Tutorial 9. Post-processing]]
