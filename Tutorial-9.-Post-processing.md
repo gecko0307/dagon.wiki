@@ -1,0 +1,16 @@
+Post-processing stack is a part of `BaseScene3D`. You only have to enable and set up the filters you wish.
+```d
+motionBlur.enabled = true;
+
+glow.enabled = true;
+glow.brightness = 0.6;
+glow.radius = 5;
+
+lensDistortion.enabled = true;
+lensDistortion.dispersion = 0.2;
+
+antiAliasing.enabled = true;
+```
+This is how the game will look like with all filters on:
+
+![](https://www.dropbox.com/s/v1asklo9tialmm8/postprocessing.jpg?raw=1)
