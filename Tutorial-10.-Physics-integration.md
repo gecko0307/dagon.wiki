@@ -1,4 +1,4 @@
-Basically you want to synchronize your entities with rigid bodies from a physics engine. This can be done with custom controller. An `EntityController` is an object that is responsible for calculating entity's transformation matrix every time step. Our controller class for interaction with [dmech](https://github.com/gecko0307/dmech) physics engine may look like this:
+Basically you want to synchronize your entities with rigid bodies from a physics engine. This can be done with a custom controller. An `EntityController` is an object that is responsible for calculating entity's transformation matrix every time step. Our controller class for interaction with [dmech](https://github.com/gecko0307/dmech) physics engine may look like this:
 ```d
 class RigidBodyController: EntityController
 {
