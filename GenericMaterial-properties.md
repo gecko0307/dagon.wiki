@@ -2,6 +2,8 @@
 
 `emission` - self-illumination color.
 
+`energy` - self-illumination brightness.
+
 `roughness` - roughness of a surface.
 
 `metallic` - metallicity of a surface.
