@@ -9,4 +9,5 @@ Warning: these tutorials apply to recent Dagon functionality which may be unavai
 7. [[First Person Camera|Tutorial 7. First Person Camera]]
 8. [[Procedural Sky|Tutorial 8. Procedural Sky]]
 9. [[Post-processing|Tutorial 9. Post-processing]]
-10. [[Physics integration|Tutorial 10. Physics integration]]
+10. [[Physics Integration|Tutorial 10. Physics integration]]
+11. [[Exporting Assets from Blender|Tutorial 11. Exporting Assets from Blender]]
