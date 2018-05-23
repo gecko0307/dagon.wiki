@@ -14,7 +14,7 @@ override void onAssetsRequest()
     addAsset(myAsset, "data/scene.asset");
 }
 ```
-Now you can access the asset using `entity` property of `myAsset`. It returns a root entity of the asset - that is, an entity that is a parent for all root level objects in the Blender scene. You can use root entity as a drawable for other entities:
+Now you can access the asset using `entity` property of `myAsset`. It returns a root entity of the asset - that is, an entity that is a parent for all root level objects in the Blender scene. You can use root entity as a drawable object for other entities:
 ```d
 Entity myAssetInstance = createEntity3D();
 myAssetInstance.drawable = myAsset.entity;
