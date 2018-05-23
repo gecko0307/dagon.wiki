@@ -19,7 +19,7 @@ Now you can access the asset using `entity` property of `myAsset`. It returns a 
 Entity myAssetInstance = createEntity3D();
 myAssetInstance.drawable = myAsset.entity;
 ```
-This is a neat way to have multiple instances of the same asset in your game. If the asset is meant to be used directly (like a level geometry), it would be better to just append its root entity to the scene:
+This is a neat way to have multiple instances of the same asset. If the asset is meant to be used directly (like a level geometry), it would be better to just append its root entity to the scene:
 ```d
 addEntity3D(myAsset.entity);
 ```
