@@ -1,4 +1,4 @@
-Post-processing stack is a part of `BaseScene3D`. You only have to enable and set up the filters you wish.
+Post-processing stack is a part of `Scene` class. You only have to enable and set up the filters you wish.
 ```d
 motionBlur.enabled = true;
 
