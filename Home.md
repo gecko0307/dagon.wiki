@@ -5,7 +5,10 @@ Dagon is a 3D game engine for D language based on OpenGL 3.3 and SDL2.
 2. Implementing a modern, easy to use, extendable 3D game engine for D due to the lack of such. We believe that D is an excellent language for game development and it deserves more attention in this domain.
 3. Creating a use case for [dlib](https://github.com/gecko0307/dlib) for educational purposes.
 
-### Creating assets
+### The Name
+Dagon is named after a god from H. P. Lovecraft's Cthulhu Mythos pantheon.
+
+### Creating Assets
 Dagon is a framework-style engine, meaning that it is controlled programmatically and doesn't provide you with an editor. How you will build your scenes is up to you. You can build them manually by loading models one by one in your code, create your own scene format, or [[export asset packages from Blender|Tutorial 11. Exporting Assets from Blender]]. 
 
 Currently Dagon supports loading OBJ and IQM models.
