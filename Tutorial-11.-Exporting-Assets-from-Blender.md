@@ -2,7 +2,7 @@ Although most games usually utulize their own asset formats, specifically design
 
 An asset package contains entities, meshes, materials and textures. After you enable the addon, your objects and materials will get new properties specific to Dagon - they are the same properties that you can set programmatically in D.
 
-Add some meshes to your scene, unwrap them (meshes without an UV map will render incorrectly, and Dagon will print a warning about them), add materials if you wish and export the scene to an *.asset file using usual export menu. The addon will also create a directory with all exported data so that you can easily examine an asset file contents if something doesn't work as you expected.
+Add some meshes to your scene, unwrap them (meshes without an UV map will render incorrectly, and Dagon will print a warning about them), add materials if you wish and export the scene to an *.asset file using usual export menu. The addon will also create a folder with all exported data so that you can easily examine an asset file contents if something doesn't work as you expected. This folder is not needed to actually load the package in a game, so you can delete it.
 
 Now put the asset file somewhere your game can access it and add the following to your scene class:
 ```d
