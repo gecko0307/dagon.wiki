@@ -1,6 +1,6 @@
 You'll definitely want to load some textures and apply them to materials. This is very easy. Add a `TextureAsset` to your scene:
 ```d
-class TestScene: BaseScene3D
+class TestScene: Scene
 {
     // other stuff here...
     TextureAsset aTexGrass;
