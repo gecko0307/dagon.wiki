@@ -1,4 +1,7 @@
-Dagon is a 3D game engine for D language based on OpenGL 3.3 and SDL2. Main goal of this project is to implement a new, modern engine for [Atrium](https://github.com/gecko0307/atrium), and hence Dagon is mainly targeted to first person action games, but nothing stops you from using it in a game of any genre.
+Dagon is a 3D game engine for D language based on OpenGL 3.3 and SDL2. 
+
+### Project Goals
+* Main goal of this project is to implement a new, modern engine for [Atrium](https://github.com/gecko0307/atrium), and hence Dagon is mainly targeted to first person action games, but nothing stops you from using it in a game of any genre.
 
 ### Creating assets
 Dagon is a framework-style engine, meaning that it is controlled programmatically and doesn't provide you with an editor. How you will build your scenes is up to you. You can build them manually by loading models one by one in your code, create your own scene format, or [[export asset packages from Blender|Tutorial 11. Exporting Assets from Blender]]. 
