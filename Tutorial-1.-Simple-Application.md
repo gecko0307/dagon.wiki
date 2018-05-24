@@ -15,8 +15,7 @@ class TestScene: Scene
 
     override void onAssetsRequest()
     {    
-        aOBJSuzanne = New!OBJAsset(assetManager);
-        addAsset(aOBJSuzanne, "data/suzanne.obj");
+        aOBJSuzanne = addOBJAsset("data/suzanne.obj");
     }
 
     override void onAllocate()
