@@ -1,4 +1,4 @@
-Dagon is a 3D game engine for D language based on OpenGL 4.0 and SDL2. It features a forward HDR renderer with clustered shading, PBR materials, an event manager built around SDL's event queue, scene and asset managers, entity-behaviour paradigm. 
+Dagon is a 3D game engine for D language based on OpenGL 4.0 and SDL2. It features deferred HDR renderer, PBR materials, an event manager built around SDL's event queue, scene and asset managers, entity-behaviour paradigm. 
 
 ### Project Goals
 1. Replacing DGL as an engine for [Atrium](https://github.com/gecko0307/atrium). This means that Dagon is mainly targeted to first person action games, but nothing stops you from using it in a game of any genre.
