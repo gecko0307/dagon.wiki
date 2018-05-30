@@ -1,5 +1,9 @@
 Post-processing stack is a part of `Scene` class. You only have to enable and set up the filters you wish.
 ```d
+hdr.autoExposure = true;
+
+ssao.enabled = true;
+
 motionBlur.enabled = true;
 
 glow.enabled = true;
