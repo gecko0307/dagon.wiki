@@ -1,4 +1,4 @@
-Post-processing stack is a part of `Scene` class. You only have to enable and configure filters you wish.
+Post-processing stack is a part of `Scene` class. You only have to enable and configure any filters you wish.
 ```d
 hdr.autoExposure = true;
 
