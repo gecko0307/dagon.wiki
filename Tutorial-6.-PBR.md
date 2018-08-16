@@ -8,7 +8,7 @@ Materials in Dagon supports the following PBR parameters:
 
 `roughness` - roughness of a surface, a number between 0.0 and 1.0. This affects blurriness of specular reflection. Materials like metal, shiny plastic or polished wood have low roughness, and materials like raw stone, concrete or cloth have high roughness. You can assign `float` or `Texture` to it (though only R channel of a texture will be used).
 
-`metallic` - metallicity of a surface, a number between 0.0 and 1.0. This affects color of specular reflection: for metals incoming light color is modulated by surface color, and for other materials it isn't. All metals (conductors) have high metallicity, and other materials (dielectrics) have low. You can assign `float` or `Texture` to it (though only R channel of a texture will be used).
+`metallic` - metallicity of a surface, a number between 0.0 and 1.0. This affects color of specular reflection: for metals (conductors) incoming light color is modulated by surface color, and for other materials (dielectrics) it isn't, so, for example, a red chrome covered christmas ball looks different from red plastic ball. You can assign `float` or `Texture` to it (though only R channel of a texture will be used).
 
 For basic materials, numeric PBR parameters can be enough. For example, this is a shiny red plastic:
 ```d
