@@ -29,4 +29,4 @@ Mesh myMesh = myAsset.mesh("myMesh.obj");
 GenericMaterial myMaterial = myAsset.material("myMaterial.obj");
 Texture myTexture = myAsset.texture("myTexture.obj");
 ```
-They are ready for reuse and behave the same as explicitly created objects.
+They are ready for reuse and behave the same as explicitly created objects. You don't have to worry about managing asset resources, as they are fully controlled by an asset manager and properly released on scene end.
