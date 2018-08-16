@@ -22,3 +22,11 @@ This is a neat way to have multiple instances of the same asset. If the asset is
 ```d
 addEntity3D(myAsset.entity);
 ```
+You can get any entity from your asset by its file name with overloaded `entity` function. The same is true for meshes, materials, and textures:
+```d
+Entity myEntity = myAsset.entity("myEntity.entity");
+Mesh myMesh = myAsset.mesh("myMesh.obj");
+GenericMaterial myMaterial = myAsset.material("myMaterial.obj");
+Texture myTexture = myAsset.texture("myTexture.obj");
+```
+They are ready for reuse and behave the same as explicitly created objects.
