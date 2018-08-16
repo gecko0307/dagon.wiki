@@ -67,7 +67,7 @@ void main(string[] args)
 }
 ```
 
-5. Compile and run. Make sure to have latest SDL2 and Freetype installed. If you're on Windows, you can take them from [Dagon demo application](https://github.com/gecko0307/dagon-demo) and put to your project in `lib` directory.
+5. Compile and run. Make sure to have latest SDL2 and Freetype installed. If you're on Windows, you can take them from [Dagon demo application](https://github.com/gecko0307/dagon-demo) and put to your project in `lib` directory. Otherwise Dagon will use SDL2 and Freetype installed system-wise.
 
 You should see something like this:
 
