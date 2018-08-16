@@ -1,6 +1,6 @@
 Although most games usually utulize their own asset formats, specifically designed to fullfill their needs, Dagon provides a simple native solution for exporting game resources from 3D modeling software - an asset package. It is a file with *.asset extension. You can find its format specification [[here|Asset Package Format]]. We provide a reference [asset exporter for Blender 2.70+](https://github.com/gecko0307/dagon/blob/master/tools/io_export_dagon_asset.py).
 
-Currently asset files are somewhat limited and don't support all features of Dagon (like entity behaviours and controllers, particles, custom shaders, etc.), so they are suitable only for simple games, but the format will be extended in future.
+Currently asset files are somewhat limited and don't support all features of Dagon (like behaviours, controllers, particles, custom shaders, etc.), so they are suitable only for simple games, but the format will be extended in future.
 
 An asset package contains entities, meshes, materials and textures. After you enable the addon, your objects and materials will get new properties specific to Dagon - they are the same properties that you can set programmatically in D.
 
