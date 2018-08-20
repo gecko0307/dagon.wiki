@@ -17,4 +17,4 @@ mParticles.depthWrite = false;
 mParticles.blending = Transparent;
 particleSystem.material = mParticles;
 ```
-Particles can be shaded using procedural or user-defined normal map. 
+Particles can be shaded using procedural or user-defined normal map. Because they are blended objects, they can't use deferred shading and so are shaded using only sun light.
