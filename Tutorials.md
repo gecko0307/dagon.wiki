@@ -11,3 +11,4 @@ Warning: these tutorials apply to recent Dagon functionality which may be unavai
 9. [[Post-processing|Tutorial 9. Post-processing]]
 10. [[Physics Integration|Tutorial 10. Physics Integration]]
 11. [[Exporting Assets from Blender|Tutorial 11. Exporting Assets from Blender]]
+12. [[Particles|Tutorial 12. Particles]]
