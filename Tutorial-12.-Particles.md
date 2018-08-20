@@ -46,7 +46,7 @@ particleSystem.scaleStep = Vector3f(1.0f, 1.0f, 1.0f);
 
 `minLifetime`, `maxLifetime` determine minimum and maximum lifetime of a particle in seconds. Actual lifetime is a random value in this range.
 
-`minInitialSpeed`, `maxInitialSpeed` determine minimum and maximum initial speed of a particle in m/s<sup>2</sup>. Actual initial speed is a random value in this range.
+`minInitialSpeed`, `maxInitialSpeed` determine minimum and maximum initial speed of a particle in m/s. Actual initial speed is a random value in this range.
 
 `minSize`, `maxSize` determine minimum and maximum initial half-size of a particle billboard. Actual initial half-size is a random value in this range.
 
