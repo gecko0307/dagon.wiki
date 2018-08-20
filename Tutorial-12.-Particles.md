@@ -51,3 +51,9 @@ particleSystem.scaleStep = Vector3f(1.0f, 1.0f, 1.0f);
 `minSize`, `maxSize` determine minimum and maximum initial half-size of a particle billboard. Actual initial half-size is a random value in this range.
 
 `scaleStep` is a vector determining half-size change speed. A value of `Vector3f(0, 0, 0)` means no change.
+
+As already stated, you can render any object as a particle:
+```d
+particleSystem.particleEntity = myEntity;
+```
+This mode will respect entity's material and children.
