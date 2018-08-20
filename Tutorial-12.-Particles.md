@@ -30,7 +30,7 @@ mParticles.normal = aTexParticleNormal.texture;
 To simulate different effects, random factors can be used - such as initial direction randomness, initial position radius, lifetime range, speed range, and size range:
 ```d
 particleSystem.initialDirectionRandomFactor = 1.0f;
-particleSystem.initialDirection = Vector3f(0, 1, 0);
+particleSystem.initialDirection = Vector3f(0.0f, 1.0f, 0.0f);
 particleSystem.initialPositionRandomRadius = 0.0f;
 particleSystem.minLifetime = 1.0f;
 particleSystem.maxLifetime = 3.0f;
