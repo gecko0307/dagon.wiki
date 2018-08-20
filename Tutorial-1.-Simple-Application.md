@@ -4,6 +4,10 @@ This tutorial will guide you through creating your first Dagon application.
 
 2. Import `dagon` module and create a class that inherits from `Scene`:
 ```d
+module main;
+
+import dagon;
+
 class TestScene: Scene
 {
     OBJAsset aOBJSuzanne;
