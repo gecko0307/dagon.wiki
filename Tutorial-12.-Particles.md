@@ -7,3 +7,13 @@ To create a particle system, attach `ParticleSystem` modifier to your entity:
 auto particles = createEntity3D();
 auto particleSystem = New!ParticleSystem(particles, 50);
 ```
+Particles will render poorly without a dedicated material, so create one:
+```d
+auto particleMatBackend = New!ParticleBackend(gbuffer, assetManager);
+auto mParticles = createMaterial(particleMatBackend);
+mParticles.diffuse = aTexParticle.texture;
+mParticles.shadeless = true;
+mParticles.depthWrite = false;
+mParticles.blending = Transparent;
+particleSystem.material = mParticles;
+```
