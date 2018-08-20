@@ -22,3 +22,8 @@ Particles can be shaded using procedural or user-defined normal map. Because the
 mParticles.shadeless = false;
 mParticles.particleSphericalNormal = true;
 ```
+`particleSphericalNormal` switches simple procedural normal map that treats billboard as a hemisphere. To get more interesting results, custom normal map can be used:
+```d
+mParticles.particleSphericalNormal = false;
+mParticles.normal = aTexParticleNormal.texture;
+```
