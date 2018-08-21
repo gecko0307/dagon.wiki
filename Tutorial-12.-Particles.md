@@ -55,4 +55,3 @@ As already stated, you can render any object as a particle:
 ```d
 particleSystem.particleEntity = myEntity;
 ```
-This mode will respect entity's material and children.
