@@ -9,23 +9,22 @@ auto particleSystem = New!ParticleSystem(particles, 50);
 ```
 Particles will render poorly without a dedicated material, so create one:
 ```d
-auto particleMatBackend = New!ParticleBackend(gbuffer, assetManager);
-auto mParticles = createMaterial(particleMatBackend);
-mParticles.diffuse = aTexParticle.texture;
-mParticles.shadeless = true;
-mParticles.depthWrite = false;
-mParticles.blending = Transparent;
-particleSystem.material = mParticles;
+auto mParticle = createParticleMaterial();
+mParticle.diffuse = aTexParticle.texture;
+mParticle.shadeless = true;
+mParticle.depthWrite = false;
+mParticle.blending = Transparent;
+particleSystem.material = mParticle;
 ```
 Particles can be shaded using procedural or user-defined normal map. Because they are blended objects, they can't use deferred shading and so are shaded using only sun light. To render shaded particles, set the following material properties:
 ```d
-mParticles.shadeless = false;
-mParticles.particleSphericalNormal = true;
+mParticle.shadeless = false;
+mParticle.particleSphericalNormal = true;
 ```
 `particleSphericalNormal` switches simple procedural normal map that treats billboard as a hemisphere. To get more interesting results, custom normal map can be used:
 ```d
-mParticles.particleSphericalNormal = false;
-mParticles.normal = aTexParticleNormal.texture;
+mParticle.particleSphericalNormal = false;
+mParticle.normal = aTexParticleNormal.texture;
 ```
 To simulate different effects, random factors can be used - such as initial direction randomness, initial position radius, lifetime range, speed range, and size range:
 ```d
