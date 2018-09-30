@@ -2,7 +2,7 @@ Dagon supports physically-based rendering (PBR) - a combination of rendering tec
 
 There are two main PBR workflows - albedo/roughness/metallic (UE4 style) and albedo/gloss/metallic (Unity style). Dagon follows UE4 style.
 
-Materials in Dagon support the following PBR parameters:
+Materials in Dagon have the following PBR properties:
 
 `diffuse` - color of a surface. This is also called albedo or base color. You can assign `Color4f` or `Texture` to it.
 
