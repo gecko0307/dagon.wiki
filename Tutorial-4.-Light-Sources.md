@@ -6,3 +6,5 @@ auto light2 = createLight(Vector3f(2, 1, 0), Color4f(0.0f, 1.0f, 1.0f), 10.0f, 5
 Parameters are the following: position, color, energy, coverage (light volume) radius, area radius.
 
 ![](https://www.dropbox.com/s/u516b1e69rcbq4k/lights.jpg?raw=1)
+
+[Browse source code for this tutorial](https://github.com/gecko0307/dagon-tutorials/tree/master/tutorial4)
