@@ -12,3 +12,4 @@ Warning: these tutorials apply to recent Dagon functionality which may be unavai
 10. [[Physics Integration|Tutorial 10. Physics Integration]]
 11. [[Exporting Assets from Blender|Tutorial 11. Exporting Assets from Blender]]
 12. [[Particles|Tutorial 12. Particles]]
+13. [[Custom Shaders|Tutorial 13. Custom Shaders]]
