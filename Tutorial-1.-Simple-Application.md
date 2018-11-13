@@ -73,7 +73,7 @@ void main(string[] args)
 
 5. Compile and run. Make sure to have latest SDL2 and Freetype installed. If you're on Windows, you can take the `lib` directory with its content from [Dagon demo application](https://github.com/gecko0307/dagon-demo) and put it to your project along with the application executable. Otherwise Dagon will use SDL2 and Freetype installed system-wise.
 
-NOTE: Dagon 0.9.0 will automatically copy all necessary files after build, so you won't have to do it manually.
+NOTE: since Dagon 0.9.0, Dub will automatically copy all necessary files after build, so you don't have to do it manually.
 
 You should see something like this:
 
