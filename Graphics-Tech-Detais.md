@@ -9,7 +9,7 @@ Deferred rendering has the following advantages over forward rendering:
 * No hardcoded limit on light model variety. Forward rendering can handle only strictly limited set of predefined light models - usually point, spot and directional. With deferred, you can implement custom lights in addition to these. Adding a new light model is a matter of writing a new light volume shader.
 * No redundant GPU work. Classic forward renderer (without depth prepass) does full radiance calculation for every fragment, no matter if it will be discarded by depth test afterwards. Deferred renderer, by its nature, calculates radiance only for final visible fragments. For complex scenes this can matter at lot.
 * Smaller and thus faster shaders. Forward renderer usually forces you to write big, branched 'ubershaders' that handle every possible lighting scenario. In deferred, all functionality is decomposed to separate cache-friendly passes.
-* G-buffer can be used not only for computing radiance, but also for post-processing, most notably for screen-space effects (SSAO, SSLR). In forward renderer this is not possible without depth and normal prepass.
+* G-buffer can be used not only for computing radiance, but also for post-processing, most notably screen-space effects (SSAO, SSLR). In forward renderer this is not possible without depth and normal prepass.
 
 There are some disadvantages as well:
 * Higher VRAM and memory bandwidth requirements. This actually matters only for mobile platforms and less of an issue on desktop.
