@@ -32,4 +32,4 @@ Dagon uses 3 cascades placed in order of increasing distance from the camera. Be
 
 HDR
 ---
-TODO
+Dagon's renderer outputs radiance into a floating-point frame buffer without clamping the values to 0..1 range, so the buffer contains greater luminance information compared to traditional integer-based frame buffers. The final image that is visible on screen is a result of an additional tone mapping pass, which applies a non-linear luminance compression to the incoming values. Very dark and very bright pixels are compressed more, and pixels of a medium prightness are compressed less. There are three tone mapping functions supported by Dagon: Reinhard, Hable (Uncharted) and ACES.
