@@ -1,7 +1,7 @@
 This is a brief description of Dagon's graphics tech.
 
-Deferred Shading
-----------------
+Deferred Rendering
+------------------
 Deferred rendering is one of the two major techniques in rasterization. It breaks rendering into two main phases - geometry pass and light pass. First all geometry is rasterized into a set of fragment attribute buffers (often collectively called a G-buffer), which include position buffer, normal buffer, color buffer, etc. Then a desired number of light volumes are rasterized into a final radiance buffer. A light shader calculates radiance for a given fragment based on light's properties and G-buffer values corresponding to that fragment. 
 
 Deferred rendering has the following advantages over forward rendering:
