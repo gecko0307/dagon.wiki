@@ -2,7 +2,17 @@ This is a brief description of Dagon's graphics tech.
 
 Deferred Shading
 ----------------
-TODO
+Deferred rendering is one of the two major techniques in rasterization. It breaks rendering into two main phases - geometry pass and light pass. First all geometry is rasterized into a set of fragment attribute buffers (often collectively called a G-buffer), which include position buffer, normal buffer, color buffer, etc. Then a desired number of light volumes are rasterized into a final radiance buffer. A light shader calculates radiance for a given fragment based on light's properties and G-buffer values corresponding to that fragment. 
+
+Deferred rendering has the following advantages over forward rendering:
+* No hardcoded limit on light number. Usually the number of lights is limited only by GPU fillrate, not some fixed maximum.
+* No hardcoded limit on light model variety. Forward rendering can handle only strictly limited set of predefined light models - usually point, spot and directional. With deferred, you can implement custom lights in addition to these. Adding a new light model is a matter of writing a new light volume shader.
+* Smaller and thus faster shaders. Forward renderer usually forces you to write big, branched 'ubershaders' that handle every possible lighting scenario. In deferred, all functionality is decomposed to separate cache-friendly passes.
+
+There are some disadvantages as well:
+* Less material variety. In classic deferred renderer BRDF is defined by light volume shaders, but each of them should use the same BRDF for a consistent result. This limitation is less critical if a renderer uses PBR principles (albedo, roughness and metallic maps, microfacet BRDF, image-based lighting, etc.). PBR, which is de-facto standard way of defining materials nowadays, allows greater variety of common materials, such as colored metals, shiny and rough dielectrics, and any combinations of them on the same surface. PBR extension of a deferred renderer comes at additional VRAM cost, but the outcome is invaluable.
+
+Dagon uses a combination of deferred and forward renderers. Opaque objects are rendered in deferred mode, and transparent (blended) objects are rendered in forward mode afterwards. 
 
 Spherical Area Lights
 ---------------------
