@@ -7,7 +7,7 @@ Deferred rendering is one of the two major techniques in rasterization. It break
 Deferred rendering has the following advantages over forward rendering:
 * No hardcoded limit on light number. Usually the number of lights is limited only by GPU fillrate, not some fixed maximum.
 * No hardcoded limit on light model variety. Forward rendering can handle only strictly limited set of predefined light models - usually point, spot and directional. With deferred, you can implement custom lights in addition to these. Adding a new light model is a matter of writing a new light volume shader.
-* No wasted fragments. Forward renderer does full radiance calculation for every fragment, no matter if it will be discarded by depth test afterwards. Deferred renderer calculates radiance only for final visible fragments.
+* No redundant GPU work. Forward renderer does full radiance calculation for every fragment, no matter if it will be discarded by depth test afterwards. Deferred renderer calculates radiance only for final visible fragments.
 * Smaller and thus faster shaders. Forward renderer usually forces you to write big, branched 'ubershaders' that handle every possible lighting scenario. In deferred, all functionality is decomposed to separate cache-friendly passes.
 
 There are some disadvantages as well:
