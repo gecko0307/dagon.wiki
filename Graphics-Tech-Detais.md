@@ -11,7 +11,7 @@ Deferred rendering has the following advantages over forward rendering:
 
 There are some disadvantages as well:
 * Higher VRAM and memory bandwidth requirements. This actually matters only for mobile platforms and less of an issue on desktop.
-* No simple way of handling transparency. We can't simply blend a fragment to G-buffer over existing data because then the resulting attributes will be meaningless. Transparent objects are usually discarded at the geometry pass and rendered in forward mode as the final step after the light pass.
+* No simple way of handling transparency. We can't simply blend a fragment to G-buffer over existing data because then the resulting attributes will be meaningless. Transparent objects are usually discarded at the geometry pass and rendered in forward mode as a final step after the light pass.
 * Less material variety. In classic deferred renderer BRDF is defined by light volume shaders, but each of them should use the same BRDF for a consistent result. This limitation is less critical if a renderer uses PBR principles (albedo, roughness and metallic maps, microfacet BRDF, image-based lighting, etc.). PBR, which is de-facto standard way of defining materials nowadays, allows greater variety of common materials, such as colored metals, shiny and rough dielectrics, and any combinations of them on the same surface. PBR extension of a deferred renderer comes at additional VRAM cost, but the outcome is invaluable. Again, objects with custom BRDFs can be rendered in forward mode.
 
 Spherical Area Lights
