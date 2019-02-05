@@ -14,3 +14,4 @@ Warning: these tutorials apply to recent Dagon functionality which may be unavai
 12. [[Particles|Tutorial 12. Particles]]
 13. [[Custom Shaders|Tutorial 13. Custom Shaders]]
 14. [[Terrain|Tutorial 14. Terrain]]
+15. [[Decals|Tutorial 15. Decals]]
