@@ -71,7 +71,7 @@ void main(string[] args)
 }
 ```
 
-5. Compile and run (`dub build`). Make sure to have latest SDL2 and Freetype installed. If you're on Windows, Dub will automatically copy the libraries after each build to the project directory, so you don't have to do it manually. It will also copy some internal data files used by the engine and put them to `data/__internal` folder. Please, don't delete it, otherwise the application will work incorrectly.
+5. Compile and run (`dub build`). Make sure to have latest SDL2, Freetype and Nuklear installed. If you're on Windows, Dub will automatically copy the libraries after each build to the project directory, so you don't have to do it manually. It will also copy some internal data files used by the engine and put them to `data/__internal` folder. Please, don't delete it, otherwise the application will work incorrectly.
 
 You should see something like this:
 
