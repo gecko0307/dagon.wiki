@@ -16,6 +16,7 @@ override void onAllocate()
     super.onAllocate();
         
     environment.environmentMap = aTexEnvmap.texture;
+    environment.skyMap = aTexEnvmap.texture;
 
     // Other stuff...
 }
