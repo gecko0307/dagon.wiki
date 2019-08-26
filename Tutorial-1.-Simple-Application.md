@@ -1,3 +1,5 @@
+**Dagon version: 0.10**
+
 This tutorial will guide you through creating your first Dagon application.
 
 1. Create a new Dub project and add `"dagon": "~master"` dependency to your `dub.json`. You can use a release instead of the master branch if you want stability, but that way you won't get all the latest features (remember that Dagon is not production-ready).
