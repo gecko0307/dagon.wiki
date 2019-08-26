@@ -1,5 +1,5 @@
-Environment Maps
-----------------
+**Dagon version: 0.10**
+
 HDR environment maps are essential for realistic rendering. In Dagon, they are also easy to use:
 ```d
 TextureAsset aTexEnvmap;
