@@ -1,5 +1,5 @@
-First Person Camera
--------------------
+**Dagon version: 0.10**
+
 To make, for example, a first person shooter, an appropriate `View` object should be used. Dagon has such an object - `FirstPersonView`:
 ```d
 auto eCamera = createEntity3D();
