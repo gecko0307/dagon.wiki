@@ -1,5 +1,3 @@
-Warning: these tutorials apply to recent Dagon functionality which may be unavailable in the latest release. To follow them, you should use `~master` branch. Be careful, the engine is still under active development, so API is unstable.
-
 1. [[Simple Application|Tutorial 1. Simple Application]]
 2. [[Textures|Tutorial 2. Textures]]
 3. [[Normal maps|Tutorial 3. Normal Maps]]
