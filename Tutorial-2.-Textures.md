@@ -1,3 +1,5 @@
+**Dagon version: 0.10**
+
 You'll definitely want to load some textures and apply them to materials. This is very easy. Add a `TextureAsset` to your scene:
 ```d
 class TestScene: Scene
