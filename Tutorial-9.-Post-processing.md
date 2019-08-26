@@ -1,3 +1,5 @@
+**Dagon version: 0.10**
+
 Post-processing stack is a part of `Renderer` class. You only have to enable and configure any filters you wish.
 ```d
 renderer.hdr.autoExposure = true;
