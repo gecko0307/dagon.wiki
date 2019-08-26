@@ -1,3 +1,5 @@
+**Dagon version: 0.10**
+
 Although most games usually utulize their own asset formats, specifically designed to fullfill their needs, Dagon provides a simple native solution for exporting game resources from 3D modeling software - an asset package. It is a file with *.asset extension. You can find its format specification [[here|Asset Package Format]]. 
 
 Asset packages contains entities, meshes, materials and textures. Currently they are somewhat limited and don't support all features of Dagon (like actors, behaviours, controllers, particles, custom shaders, etc.), so they are suitable only for simple games, but the format will be extended in future. The plan is to support metadata with user-defined semantics, that will allow storing game-specific information.
