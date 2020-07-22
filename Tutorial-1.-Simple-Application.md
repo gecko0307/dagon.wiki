@@ -1,4 +1,4 @@
-**Dagon version: ~master**
+**Dagon version: 0.11**
 
 This tutorial will guide you through creating your first Dagon application.
 
