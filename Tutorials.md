@@ -14,3 +14,4 @@
 14. [[Terrain|Tutorial 14. Terrain]]
 15. [[Decals|Tutorial 15. Decals]]
 16. [[Character Controller|Tutorial 16. Character Controller]]
+17. [[Nuklear GUI|Tutorial 17. Nuklear GUI]]
