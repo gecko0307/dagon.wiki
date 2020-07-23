@@ -1,17 +1,17 @@
-**Dagon version: 0.10**
+**Dagon version: 0.11**
 
 You'll definitely want to load some textures and apply them to materials. This is very easy. Add a `TextureAsset` to your scene:
 ```d
 class TestScene: Scene
 {
-    // other stuff here...
     TextureAsset aTexGrass;
+
     // other stuff here...
 }
 ```
-Now load it in `onAssetsRequest`:
+Now load it in `beforeLoad`:
 ```d
-override void onAssetsRequest()
+override void beforeLoad()
 {    
     // other stuff here...
     aTexGrass = addTextureAsset("data/grass.png");
