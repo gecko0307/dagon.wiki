@@ -19,7 +19,7 @@ override void beforeLoad()
 ```
 Create a material and apply the texture:
 ```d
-auto matGround = createMaterial();
+auto matGround = addMaterial();
 matGround.diffuse = aTexGrass.texture;
 ```
 Yes, in Dagon you can assign both colors and textures to material parameters!
