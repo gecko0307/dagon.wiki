@@ -2,7 +2,7 @@
 
 This tutorial will guide you through creating your first Dagon application.
 
-1. Create a new Dub project and add `"dagon": "~master"` dependency to your `dub.json`.
+1. Create a new Dub project and add `"dagon": "0.11.0-beta1"` dependency to your `dub.json`.
 
 2. Import `dagon` module and create a class that inherits from `Scene`:
 ```d
