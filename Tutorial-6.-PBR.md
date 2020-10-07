@@ -1,4 +1,4 @@
-**Dagon version: 0.10**
+**Dagon version: 0.11**
 
 Dagon supports physically-based rendering (PBR) - a combination of rendering techniques that bring real-time graphics closer to real world by following laws of optics. PBR operates on a unified set of inputs that are completely independent from lighting, so PBR materials look consistent in any environment and are usually portable between different graphics software and game engines. 
 
@@ -14,13 +14,13 @@ Materials in Dagon have the following PBR properties:
 
 For basic materials, numeric PBR parameters can be enough. For example, this is a shiny red plastic:
 ```d
-auto mPlastic = createMaterial();
+auto mPlastic = addMaterial();
 mPlastic.diffuse = Color4f(1.0, 0.2, 0.2, 1.0);
 mPlastic.roughness = 0.1f;
 ```
 Bronze-like metal:
 ```d
-auto mMetal = createMaterial();
+auto mMetal = addMaterial();
 mMetal.diffuse = Color4f(1.0, 0.5, 0.1, 1.0);
 mMetal.roughness = 0.1f;
 mMetal.metallic = 1.0f;
@@ -30,7 +30,7 @@ mMetal.metallic = 1.0f;
 
 A lot more interesting effects can be achieved with texture-based parameters. Here is a setup for Andrew Maximov's famous Cerberus model:
 ```d
-auto mCerberus = createMaterial();
+auto mCerberus = addMaterial();
 mCerberus.diffuse = aTexCerberusAlbedo.texture;
 mCerberus.roughness = aTexCerberusRoughness.texture;
 mCerberus.metallic = aTexCerberusMetallic.texture;
