@@ -37,3 +37,5 @@ mHelmet.emission = aTexHelmetEmission.texture;
 ```
 
 ![](https://gamedev.timurgafarov.ru/wp-content/uploads/2020/10/dagon-filmic.jpg?raw=1)
+
+[Browse source code for this tutorial](https://github.com/gecko0307/dagon-tutorials/tree/master/tutorial6)
