@@ -26,15 +26,14 @@ mMetal.roughness = 0.1f;
 mMetal.metallic = 1.0f;
 ```
 
-![]( https://www.dropbox.com/s/lkgrb1it7913ce6/materials.png?raw=1)
-
-A lot more interesting effects can be achieved with texture-based parameters. Here is a setup for Andrew Maximov's famous Cerberus model:
+A lot more interesting effects can be achieved with texture-based parameters. Here is a setup for Damaged Helmet model by [theblueturtle_](https://sketchfab.com/theblueturtle_):
 ```d
-auto mCerberus = addMaterial();
-mCerberus.diffuse = aTexCerberusAlbedo.texture;
-mCerberus.roughness = aTexCerberusRoughness.texture;
-mCerberus.metallic = aTexCerberusMetallic.texture;
-mCerberus.normal = aTexCerberusNormal.texture;
+auto mHelmet = addMaterial();
+mHelmet.diffuse = aTexHelmetAlbedo.texture;
+mHelmet.roughness = aTexHelmetRoughness.texture;
+mHelmet.metallic = aTexHelmetMetallic.texture;
+mHelmet.normal = aTexHelmetNormal.texture;
+mHelmet.emission = aTexHelmetEmission.texture;
 ```
 
-![](https://www.dropbox.com/s/7o4wkx1n4lzg1kq/cerberus.jpg?raw=1)
+![](https://gamedev.timurgafarov.ru/wp-content/uploads/2020/10/dagon-filmic.jpg?raw=1)
