@@ -39,8 +39,10 @@ override void onUpdate(Time t)
 
 There's also `getAxis` method that returns a value in -1..1 range, which is useful for analog controls, such as steering in racing games. For example, you can assign joystick axes and several virtual axes to `horizontal` and `vertical` bindings in your configuration:
 
+```
 horizontal: "ga_leftx, va(kb_right, kb_left), va(gb_dpright, gb_dpleft)";
 vertical: "ga_lefty, va(kb_down, kb_up), va(gb_dpdown, gb_dpup)";
+```
 
 ```d
 override void onUpdate(Time t)
