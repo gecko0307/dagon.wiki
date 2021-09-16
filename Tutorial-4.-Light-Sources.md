@@ -1,4 +1,4 @@
-**Dagon version: 0.11**
+**Dagon version: >=0.11**
 
 The light we've used so far is sun light - that is, a directional light source that emits parallel rays. The engine also supports point lights - they are, in fact, area lights because you can specify their radius. They are created like this:
 ```d
