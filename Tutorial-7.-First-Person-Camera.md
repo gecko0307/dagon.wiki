@@ -1,4 +1,4 @@
-**Dagon version: 0.11**
+**Dagon version: >=0.11**
 
 To make, for example, a first person shooter, you can use built-in `FirstPersonViewComponent` on the camera:
 ```d
