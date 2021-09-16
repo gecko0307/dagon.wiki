@@ -1,4 +1,4 @@
-**Dagon version: 0.11**
+**Dagon version: >=0.11**
 
 Dagon supports physically-based rendering (PBR) - a combination of rendering techniques that bring real-time graphics closer to real world by following laws of optics. PBR operates on a unified set of inputs that are completely independent from lighting, so PBR materials look consistent in any environment and are usually portable between different graphics software and game engines. 
 
