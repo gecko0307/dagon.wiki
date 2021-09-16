@@ -1,4 +1,4 @@
-**Dagon version: 0.11**
+**Dagon version: >=0.11**
 
 Dagon has a built-in input system that abstractizes the way how user interacts with the application. The simplest way is to listen to keyboard, mouse and joystick events in your scene (or in any `EventListener` implementation) and take action when particular event occurs. But this is suitable only for simple demos. In a real game you'll want to give players a possibility to customize game controls, so you are not going to hardcode any keys or joystick buttons in game code. Instead, you use abstract logic commands like "go forward", "jump", "fire", etc. Keyboard/joystick mappings for these commands should be defined in a user-editable configuration file. Dagon provides such a system, and it is available in `EventManager` class as `inputManager` property. Any `EventListener` has a shortcut to it, so you can use it directly from your scene.
 
