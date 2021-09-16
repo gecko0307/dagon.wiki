@@ -1,4 +1,4 @@
-**Dagon version: 0.10**
+**Dagon version: >=0.10**
 
 > Please keep in mind that beginning from Dagon 0.12 package assets will be deprecated in favor of glTF.
 
