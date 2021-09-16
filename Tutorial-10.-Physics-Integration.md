@@ -1,4 +1,4 @@
-**Dagon version: 0.10**
+**Dagon version: >=0.10**
 
 > Please keep in mind that beginning from Dagon 0.12 there will be new built-in physics engine, Newton. dmech is deprecated and will be eventually removed. This tutorial will be updated soon to reflect these changes.
 
