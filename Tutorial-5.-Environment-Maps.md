@@ -1,4 +1,4 @@
-**Dagon version: 0.11**
+**Dagon version: >=0.11**
 
 HDR environment maps are essential for realistic rendering. In Dagon, they are also easy to use:
 ```d
