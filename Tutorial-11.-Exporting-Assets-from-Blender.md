@@ -1,6 +1,6 @@
 **Dagon version: >=0.10**
 
-> Please keep in mind that beginning from Dagon 0.12 package assets will be deprecated in favor of glTF.
+> Please keep in mind that beginning from Dagon 0.12 package assets are deprecated in favor of glTF.
 
 Although most games usually utilize their own asset formats, specifically designed to fullfill their needs, Dagon provides a simple native solution for exporting game resources from 3D modeling software - an asset package. It is a file with *.asset extension. You can find its format specification [[here|Asset Package Format]]. 
 
