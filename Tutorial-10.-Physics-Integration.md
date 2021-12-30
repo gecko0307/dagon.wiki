@@ -1,6 +1,6 @@
 **Dagon version: >=0.10**
 
-> Please keep in mind that beginning from Dagon 0.12 there will be new built-in physics engine, Newton. dmech is deprecated and will be eventually removed. This tutorial will be updated soon to reflect these changes.
+> Please keep in mind that beginning from Dagon 0.12 there is a new built-in physics engine, Newton. dmech is deprecated and will be eventually removed. This tutorial will be updated soon to reflect these changes.
 
 Basically you want to synchronize your entities with rigid bodies from a physics engine. This can be done with a custom controller. An `EntityController` is an object that is responsible for calculating entity's transformation matrix every time step. Our controller class for interaction with [dmech](https://github.com/gecko0307/dmech) physics engine may look like this:
 ```d
