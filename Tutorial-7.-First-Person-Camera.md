@@ -9,22 +9,13 @@ fpview = New!FirstPersonViewComponent(eventManager, camera);
 Now the user can rotate the camera with mouse, but can't move. Let's add some keyboard input: 
 
 ```d
-void cameraControl(double dt)
-{
-    Vector3f forward = camera.transformation.forward;
-    Vector3f right = camera.transformation.right; 
-    float speed = 3.0f;
-    Vector3f dir = Vector3f(0, 0, 0);
-    if (eventManager.keyPressed[KEY_W]) dir += -forward;
-    if (eventManager.keyPressed[KEY_S]) dir += forward;
-    if (eventManager.keyPressed[KEY_A]) dir += -right;
-    if (eventManager.keyPressed[KEY_D]) dir += right;
-    camera.position += dir.normalized * speed * dt;
-}
-    
 override void onUpdate(Time time)
 {
-    cameraControl(time.delta);
+    float speed = 5.0f * time.delta;
+    if (inputManager.getButton("forward")) camera.move(-speed);
+    if (inputManager.getButton("back")) camera.move(speed);
+    if (inputManager.getButton("left")) camera.strafe(-speed);
+    if (inputManager.getButton("right")) camera.strafe(speed);
 }
 ```
 `onUpdate` is called with fixed rate (60 times per second by default, so `time.delta` equals `1.0 / 60.0`).
