@@ -6,7 +6,7 @@ auto camera = addCamera();
 camera.position = Vector3f(5.0f, 2.0f, 0.0f);
 fpview = New!FirstPersonViewComponent(eventManager, camera);
 ```
-Now the user can rotate the camera with mouse, but can't move. Let's add some keyboard input: 
+Now the user can rotate the camera with mouse, but can't move. Let's add some input: 
 
 ```d
 override void onUpdate(Time time)
