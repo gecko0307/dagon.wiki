@@ -95,7 +95,9 @@ override void onMouseButtonDown(int button)
         unfocused = !ui.itemIsAnyActive();
     }
     view.active = unfocused;
-}override void onMouseButtonUp(int button)
+}
+
+override void onMouseButtonUp(int button)
 {
     bool unfocused = true;
     if (uiEntity.visible)
