@@ -7,7 +7,7 @@
 7. [[First Person Camera|Tutorial 7. First Person Camera]]
 8. [[Procedural Sky|Tutorial 8. Procedural Sky]]
 9. [[Post-processing|Tutorial 9. Post-processing]]
-10. [[Physics|Tutorial 10. Physics Integration]]
+10. [[Physics|Tutorial 10. Physics]]
 11. [[Exporting Assets from Blender|Tutorial 11. Exporting Assets from Blender]]
 12. [[Particles|Tutorial 12. Particles]]
 13. [[Custom Shaders|Tutorial 13. Custom Shaders]]
