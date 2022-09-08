@@ -55,7 +55,7 @@ class PhysicsScene: Scene
 }
 ```
 
-Creating bodies is very easy. Any body requires a shape - an object that is used to detect collisions. For example, this is how a box shape is created:
+Now we can create bodies, which is very easy. Any body requires a shape - an object that is used to detect collisions. For example, this is how a box shape is created:
 
 ```d
 auto box = New!NewtonBoxShape(Vector3f(0.5f, 0.5f, 0.5f), world);
