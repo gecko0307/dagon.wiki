@@ -8,7 +8,7 @@ Newton support is implemented as a `dagon:newton` extension. You can install it 
 dub add dagon:newton
 ```
 
-To use the extension, some groundwork is required. Because BindBC bindings don't print error messages, we must do it by ourselves (but this can be omitted in release builds):
+To use the extension, some groundwork is required. First, Newton shared library must be loaded. Because BindBC bindings don't print error messages, we must do it by ourselves (but this can be omitted in release builds):
 
 ```d
 import std.stdio;
