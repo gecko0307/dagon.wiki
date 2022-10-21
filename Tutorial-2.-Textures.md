@@ -1,4 +1,4 @@
-**Dagon version: >=0.11**
+**Dagon version: >=0.14**
 
 You'll definitely want to load some textures and apply them to materials. This is very easy. Add a `TextureAsset` to your scene:
 ```d
@@ -20,7 +20,7 @@ override void beforeLoad()
 Create a material and apply the texture:
 ```d
 auto matGround = addMaterial();
-matGround.diffuse = aTexGrass.texture;
+matGround.baseColorTexture = aTexGrass.texture;
 ```
 Yes, in Dagon you can assign both colors and textures to material parameters!
 
