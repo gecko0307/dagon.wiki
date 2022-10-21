@@ -15,7 +15,7 @@ auto mParticle = createParticleMaterial();
 mParticle.baseColorFactor = aTexParticle.texture;
 mParticle.shadeless = true;
 mParticle.depthWrite = false;
-mParticle.blending = Transparent;
+mParticle.blendMode = Transparent;
 particleSystem.material = mParticle;
 ```
 Particles can be shaded using procedural or user-defined normal map. Because they are blended objects, they can't use deferred shading and so are shaded using only sun light. To render shaded particles, set the following material properties:
