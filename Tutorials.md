@@ -16,3 +16,6 @@
 16. [[Decals|Tutorial 16. Decals]]
 17. [[Character Controller|Tutorial 17. Character Controller]]
 18. [[Nuklear GUI|Tutorial 18. Nuklear GUI]]
+19. [[3D Sound | 19. 3D Sound]]
+20. [[Animation | Animation]]
+21. [[Raycasting | Raycasting]]
