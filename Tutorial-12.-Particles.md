@@ -1,4 +1,4 @@
-**Dagon version: >=0.10**
+**Dagon version: >=0.14**
 
 Particles are a set of small, same-shaped objects whos movement is ruled by simple dynamics laws and random factors of varying influence. They are useful for simulating fire, smoke, dust, explosions, fireworks, water splashes, etc. By default particles in Dagon are billboards (camera-oriented quads), but you can use any Entity as a particle. Billboard particles can be soft (gradually blended with underlying environment based on depth distance to avoid ugly clipping). Particles also drop shadows, which can be partially transparent using alpha cutout.
 
@@ -6,7 +6,7 @@ Particles are a set of small, same-shaped objects whos movement is ruled by simp
 
 To create a particle system, attach `ParticleSystem` modifier to your entity:
 ```d
-auto particles = createEntity3D();
+auto particles = addEntity();
 auto particleSystem = New!ParticleSystem(particles, 50);
 ```
 Particles will render poorly without a dedicated material, so create one:
