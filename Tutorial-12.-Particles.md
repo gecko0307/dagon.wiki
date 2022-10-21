@@ -12,7 +12,7 @@ auto particleSystem = New!ParticleSystem(particles, 50);
 Particles will render poorly without a dedicated material, so create one:
 ```d
 auto mParticle = createParticleMaterial();
-mParticle.diffuse = aTexParticle.texture;
+mParticle.baseColorFactor = aTexParticle.texture;
 mParticle.shadeless = true;
 mParticle.depthWrite = false;
 mParticle.blending = Transparent;
