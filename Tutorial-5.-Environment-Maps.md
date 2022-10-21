@@ -1,4 +1,4 @@
-**Dagon version: >=0.11**
+**Dagon version: >=0.14**
 
 HDR environment maps are essential for realistic rendering. In Dagon, they are also easy to use:
 ```d
@@ -12,15 +12,15 @@ override void beforeLoad()
 }
 
 override void afterLoad()
-{      
-    auto cubemap = New!Cubemap(1024, assetManager);
-    cubemap.fromEquirectangularMap(aTexEnvmap.texture);
-    environment.ambientMap = cubemap;
+{
+    environment.ambientMap = aTexEnvmap.texture;
 
     // Other stuff...
 }
 ```
-This code assumes `data/envmap.hdr` is an equirectangular environment map in Radiance RGBE (HDR) format.
+This code seamlessly supports both equirectangular environment maps and DDS cubemaps. However, conversion from an equirectangular map is not done automatically, so the engine will use different sampling method for each format and the resulting picture may look different.
+
+For this tutorial I've used an equirectangular environment map in Radiance RGBE (HDR) format:
 
 ![](https://www.dropbox.com/s/i7k9mzdllyva3qh/envmap.jpg?raw=1)
 
@@ -34,7 +34,7 @@ eSky.scaling = Vector3f(100.0f, 100.0f, 100.0f);
 eSky.material = addMaterial();
 eSky.material.depthWrite = false;
 eSky.material.culling = false;
-eSky.material.diffuse = cubemap;
+eSky.material.baseColorFactor = aTexEnvmap.texture;
 ```
 ![](https://www.dropbox.com/s/i4366d7owda1abp/hdr.jpg?raw=1)
 
