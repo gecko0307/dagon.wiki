@@ -32,7 +32,12 @@ auto mHelmet = addMaterial();
 mHelmet.baseColorTexture = aTexHelmetAlbedo.texture;
 Texture roughnessMetallicTexture = New!Texture(assetManager);
 roughnessMetallicTexture.createBlank(1024, 1024, 4, 8, false);
-combineTextures([null, aTexHelmetRoughness.texture, aTexHelmetMetallic.texture, null], roughnessMetallicTexture);
+combineTextures([
+    null, 
+    aTexHelmetRoughness.texture, 
+    aTexHelmetMetallic.texture, 
+    null
+], roughnessMetallicTexture);
 roughnessMetallicTexture.generateMipmap();
 mHelmet.roughnessMetallicTexture = roughnessMetallicTexture;
 mHelmet.normalTexture = aTexHelmetNormal.texture;
