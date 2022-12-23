@@ -5,7 +5,9 @@ Interaction with the library is done with `NuklearGUI` object that binds to an `
 ```d
 import dagon;
 import dagon.ext.nuklear;
-import dagon.ext.ftfont;class UIScene: Scene
+import dagon.ext.ftfont;
+
+class UIScene: Scene
 {
     FontAsset font;
     NuklearGUI ui;
