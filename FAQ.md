@@ -3,5 +3,3 @@ Support for multiple graphics backends (such as Direct3D + different versions of
 
 ## Why not Vulkan?
 Due to the specificity of Vulkan's architecture, it can't be easily "added" to an existing single-API engine like Dagon. OpenGL functionality doesn't map one-to-one to Vulkan, the engine would be heavily adapted and rewritten in many places, and some important features may be dropped. Also Vulkan support will tightly bind the engine's logic to Vulkan's structures and execution models in their current state of affair, which is a bad thing in the long run, because the API is new and will most likely change.
-
-Overall, I'm against using Vulkan directly to write games and game engines. It is an API for machines (for the middleware), not for humans.
