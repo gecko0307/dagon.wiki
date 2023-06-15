@@ -1,5 +1,3 @@
-# FAQ
-
 ## Why Dagon doesn't support multiple graphics APIs?
 Support for multiple graphics backends (such as Direct3D + different versions of OpenGL + Metal + whatever) brings few benefits, but requires huge resources to implement and maintain. It also limits the GPU features that can be used by the application to a common denominator across all target platforms. Using multiple APIs won't make the engine faster and more reliable, won't add new features, but will increase code complexity and introduce too many otherwise unnecessary abstractions, which is something we would like to avoid.
 
