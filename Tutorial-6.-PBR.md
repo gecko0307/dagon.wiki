@@ -46,4 +46,6 @@ mHelmet.emissionTexture = aTexHelmetEmission.texture;
 
 ![](https://gamedev.timurgafarov.ru/wp-content/uploads/2020/10/dagon-filmic.jpg?raw=1)
 
+Hint: to make a simple PBR glass material, set roughness to 0 and metallic to 1, set blendMode to Transparent and opacity to 0. The surface will be transparent, but with opaque Fresnel reflection.
+
 [Browse source code for this tutorial](https://github.com/gecko0307/dagon-tutorials/tree/master/tutorial6)
