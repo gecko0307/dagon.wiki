@@ -26,7 +26,15 @@ mMetal.roughnessFactor = 0.1f;
 mMetal.metallicFactor = 1.0f;
 ```
 
-To make a simple PBR glass material, set roughnessFactor to 0, metallicFactor to 1, blendMode to Transparent and opacity to 0. The surface will be transparent, but with opaque Fresnel reflection.
+Simple glass with Fresnel reflection:
+```d
+auto mGlass = addMaterial();
+mGlass.baseColorFactor = Color4f(1.0, 1.0, 1.0, 1.0);
+mGlass.roughnessFactor = 0.0f;
+mGlass.metallicFactor = 1.0f;
+mGlass.blendMode = Transparent;
+mGlass.opacity = 0.0f;
+```
 
 A lot more interesting effects can be achieved with texture-based parameters. Here is a setup for Damaged Helmet model by [theblueturtle_](https://sketchfab.com/theblueturtle_) which also demonstrates combining separate roughness and metallic textures into one:
 ```d
