@@ -6,7 +6,7 @@ There are two main PBR workflows - metallic and specular. Dagon implements metal
 
 Materials in Dagon have the following PBR properties:
 
-`baseColorFactor` and `baseColorTexture` - color of a surface. This is also called albedo or base color.
+`baseColorFactor` and `baseColorTexture` - color of a surface. This is also called albedo.
 
 `roughnessFactor` and G channel of `roughnessMetallicTexture` - roughness of a surface, a number between 0.0 and 1.0. This affects blurriness of specular reflection. Materials like metal, shiny plastic or polished wood have low roughness, and materials like raw stone, concrete or cloth have high roughness.
 
