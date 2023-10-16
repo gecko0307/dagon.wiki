@@ -34,7 +34,7 @@ eSky.scaling = Vector3f(100.0f, 100.0f, 100.0f);
 eSky.material = addMaterial();
 eSky.material.depthWrite = false;
 eSky.material.culling = false;
-eSky.material.baseColorFactor = aTexEnvmap.texture;
+eSky.material.baseColorTexture = aTexEnvmap.texture;
 ```
 ![](https://www.dropbox.com/s/i4366d7owda1abp/hdr.jpg?raw=1)
 
