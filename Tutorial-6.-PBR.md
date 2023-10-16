@@ -2,7 +2,7 @@
 
 Dagon supports physically-based rendering (PBR) - a combination of rendering techniques that bring real-time graphics closer to real world by following laws of optics. PBR operates on a unified set of inputs that are completely independent from lighting, so PBR materials look consistent in any environment and are usually portable between different graphics software and game engines. 
 
-There are two main PBR workflows - albedo/roughness/metallic (UE4 style) and albedo/gloss/metallic (Unity style). Dagon follows UE4 style.
+There are two main PBR workflows - metallic and specular. Dagon implements metallic workflow.
 
 Materials in Dagon have the following PBR properties:
 
