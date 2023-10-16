@@ -22,8 +22,6 @@ Create a material and apply the texture:
 auto matGround = addMaterial();
 matGround.baseColorTexture = aTexGrass.texture;
 ```
-Yes, in Dagon you can assign both colors and textures to material parameters!
-
 Now you can apply `matGround` to our plane object from previous tutorial:
 ```d
 ePlane.material = matGround;
