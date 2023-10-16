@@ -1,6 +1,6 @@
 **Dagon version: >=0.14**
 
-Normal mapping nowadays is a standard technique that is used by everyone. You can easily add it to your Dagon game by defining `normal` property of a material:
+Normal mapping nowadays is a standard technique that is used by everyone. You can easily add it to your Dagon game by setting `normalTexture` of a material:
 ```d
 matGround.normalTexture = aTexStoneNormal.texture;
 ```
