@@ -20,3 +20,5 @@ stringOption: "Some text";
 * `fullscreen` - `0` or `1`, run in fullscreen or windowed mode
 * `windowTitle` - window title text
 * `hideConsole` - `0` or `1`, hide or leave the system console window. For example, it is convenient to leave it when debugging the game and hide it for end users.
+
+The engine doesn't modify `settings.conf`, and you can imlement a visual configurator in your game that modifies this file.
