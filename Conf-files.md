@@ -28,4 +28,4 @@ The engine doesn't modify `settings.conf`, and you can imlement a visual configu
 If the file doesn't exist, the engine will print a warning and run with default settings.
 
 ## input.conf
-`input.conf` contains input manager bindings. See [[Tutorial-14.-Input-Manager|input manager tutorial]] for details.
+`input.conf` contains input manager bindings. See [[input manager tutorial|Tutorial-14.-Input-Manager]] for details.
