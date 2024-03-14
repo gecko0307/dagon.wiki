@@ -22,3 +22,5 @@ stringOption: "Some text";
 * `hideConsole` - `0` or `1`, hide or leave the system console window. For example, it is convenient to leave it when debugging the game and hide it for end users.
 
 The engine doesn't modify `settings.conf`, and you can imlement a visual configurator in your game that modifies this file.
+
+If the file doesn't exist, the engine will run with default settings, but print a warning.
