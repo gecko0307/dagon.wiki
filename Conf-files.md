@@ -23,4 +23,4 @@ stringOption: "Some text";
 
 The engine doesn't modify `settings.conf`, and you can imlement a visual configurator in your game that modifies this file.
 
-If the file doesn't exist, the engine will run with default settings, but print a warning.
+If the file doesn't exist, the engine will print a warning and run with default settings.
