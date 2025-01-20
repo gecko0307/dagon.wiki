@@ -11,7 +11,7 @@ glTF feature support in Dagon:
 To export your models to glTF, you can use [Blender](https://blender.org/). The workflow is straightforward and requires almost no specific actions. A number of compatibility issues exist:
 * Dagon currently supports only `.gltf + .bin` form, `.glb` is not supported
 * Progressive encoding is not supported for JPEG images
-* EEVEE-next (Blender 4.2) drops support for alpha clipping (`"alphaMode":"MASK"` in glTF). You should add it manually in your shader using nodes; see below.
+* EEVEE-next (Blender 4.2) dropped support for alpha clipping (`"alphaMode":"MASK"` in glTF). You should add it manually in your shader using nodes; see below.
 
 > TODO: add instructions on alpha clipping.
 
