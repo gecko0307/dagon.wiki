@@ -7,3 +7,10 @@ glTF feature support in Dagon:
 * ✔️ Meshes (Dagon implements a separate mesh system for glTF models, optimized for fast loading and rendering)
 * ✔️ Materials and textures (Dagon's PBR materials are directly compatible with glTF)
 * ❌ Skins and animations (WIP)
+
+To export your models to glTF, you can use [Blender](https://blender.org/). The workflow is straightforward and requires almost no specific actions. A number of compatibility issues exist:
+* Dagon currently supports only `.gltf + .bin` form, `.glb` is not supported
+* Progressive encoding is not supported for JPEG textures
+* EEVEE-next (Blender 4.2) drops support for alpha clipping (`"alphaMode":"MASK"` in glTF). You should add it manually in your shader using nodes; see below.
+
+> TODO: add instructions on alpha clipping.
