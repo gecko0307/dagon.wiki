@@ -23,4 +23,5 @@
 23. [[ImGui|23. ImGui]]
 24. [[Skeletal animation and IQM|24. IQM]]
 25. [[Environment probes|25. Environment Probes]]
-26. [[Implementing a custom renderer|26. Custom Renderer]]
+26. [[Extra shaders: Rayleigh sky, starfield, water|26. Extra Shaders]]
+27. [[Implementing a custom renderer|26. Custom Renderer]]
