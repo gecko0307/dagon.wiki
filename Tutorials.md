@@ -26,3 +26,4 @@
 26. [[Extra shaders: Rayleigh sky, starfield, water|26. Extra Shaders]]
 27. [[Adding a loading screen|27. Custom Loading Screen]]
 28. [[Implementing a custom renderer|28. Custom Renderer]]
+29. [[Collision detection|29. Collision Detection]]
