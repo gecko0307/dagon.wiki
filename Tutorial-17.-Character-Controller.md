@@ -1,3 +1,5 @@
+**Dagon version: >=0.19.0**
+
 `dagon:newton` extension provides built-in character controller that is very easy to use. For any Entity that represents your character's visual model, you can do the following:
 
 ```d
