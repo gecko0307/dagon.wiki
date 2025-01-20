@@ -25,7 +25,7 @@ To control the character, normal `Entity` methods should not be used. Instead, y
 ```d
 void characterControls()
 {
-    float speed = 3.0f;
+    float speed = 3.0f; // speed in m/s
     if (inputManager.getButton("left")) character.move(fpview.right, -speed);
     if (inputManager.getButton("right")) character.move(fpview.right, speed);
     if (inputManager.getButton("forward")) character.move(fpview.directionHorizontal, -speed);
@@ -43,3 +43,5 @@ void characterControls()
 Note that in this example `directionHorizontal` is used instead of `direction`, because we only want to move in XZ plane.
 
 `character.updateVelocity()` should be called when all the control logics is done. This method applies a velocity change to the rigid body to produce the kinematic movement.
+
+The character's underlying rigid body interacts with other dynamic bodies in the world: the character can walk over boxes, etc. But it will not react to collision impacts from other bodies.
