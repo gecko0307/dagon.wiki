@@ -29,7 +29,7 @@ class Mycene: Scene
 }
 ```
 
-The model cannot be used directly in the scene because it has its own node hierarchy. You can however choose which entities you want to add to the scene via `useEntity`. The simplest case is to use all of them:
+The model cannot be used directly in the scene because it has its own node hierarchy, and it is not always the case that the model is used by the application entirely - it is possible to use only parts of the data, such as separate entities or meshes. You can choose which entities you want to add to the scene via `useEntity`. The simplest case is to use all of them:
 
 ```d
     override void afterLoad()
