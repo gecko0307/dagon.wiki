@@ -129,3 +129,5 @@ class PhysicsScene: Scene
 ```
 
 Convex hulls can be both static and dynamic. Concave meshes can be only static.
+
+See also [[Character Controller tutorial|Tutorial 17. Character Controller]].
