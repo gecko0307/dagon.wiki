@@ -15,7 +15,7 @@ To export your models to glTF, you can use [Blender](https://blender.org/). The 
 
 > TODO: add instructions on alpha clipping.
 
-On the Dagon side, a model is loaded via `GLTFAsset` object:
+On the application side, a model is loaded via `GLTFAsset` object:
 
 ```d
 class Mycene: Scene
