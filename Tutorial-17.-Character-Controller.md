@@ -17,3 +17,27 @@ It is advisable to construct the world in such a way that these values closely m
 The character's collision shape is composed of two bounding spheres one on top of another. They are automatically placed to match given height, so it is not recommended to set the radius substantially larger than 1/2 of the height. Recommended radius is 0.4-0.5 for a normal human height 1.6-1.8.
 
 The origin of the controlled entity matches character's feet point.
+
+To control the character, normal `Entity` methods should not be used. Instead, you should use `move` and `jump` methods of the controller. For example, you can use a `FirstPersonViewComponent` directions for movement:
+
+```d
+void characterControls()
+{
+    float speed = 3.0f;
+    if (inputManager.getButton("left")) character.move(fpview.right, -speed);
+    if (inputManager.getButton("right")) character.move(fpview.right, speed);
+    if (inputManager.getButton("forward")) character.move(fpview.directionHorizontal, -speed);
+    if (inputManager.getButton("back")) character.move(fpview.directionHorizontal, speed);
+    
+    if (inputManager.getButton("jump")) character.jump(1.0f);
+    
+    if (inputManager.getButton("crouch")) character.crouch(true);
+    else character.crouch(false);
+    
+    character.updateVelocity();
+}
+```
+
+Note that in this example `directionHorizontal` is used instead of `direction`, because we only want to move in XZ plane.
+
+`character.updateVelocity()` should be called when all the control logics is done. This method applies a velocity change to the rigid body to produce the kinematic movement.
