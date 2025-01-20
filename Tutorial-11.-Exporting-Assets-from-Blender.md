@@ -14,3 +14,31 @@ To export your models to glTF, you can use [Blender](https://blender.org/). The 
 * EEVEE-next (Blender 4.2) drops support for alpha clipping (`"alphaMode":"MASK"` in glTF). You should add it manually in your shader using nodes; see below.
 
 > TODO: add instructions on alpha clipping.
+
+On the Dagon side, a model is loaded via `GLTFAsset` object:
+
+```d
+class Mycene: Scene
+{
+    GLTFAsset model;
+
+    override void beforeLoad()
+    {
+        model = addGLTFAsset("assets/model.gltf");
+    }
+}
+```
+
+The model cannot be used directly in the scene because it has its own node hierarchy. You can however choose which entities you want to add to the scene via `useEntity`. The simplest case is to use all of them:
+
+```d
+    override void afterLoad()
+    {
+        model.markTransparentEntities();
+        useEntity(model.rootEntity);
+        foreach(node; model.nodes)
+        {
+            useEntity(node.entity);
+        }
+    }
+```
