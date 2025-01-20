@@ -46,7 +46,7 @@ Note that in this example `directionHorizontal` is used instead of `direction`, 
 
 The character's underlying rigid body interacts with other dynamic bodies in the world: the character can walk over boxes, etc. But it will not react to collision impacts from other bodies.
 
-To correctly sync the camera with the character, you can make it child of `eCharacter` and place at the character's `eyePoint`:
+To correctly sync the camera with the character, you can make it child of `eCharacter` and place at the character's local `eyePoint`:
 
 ```d
 override void onUpdate(Time t)
