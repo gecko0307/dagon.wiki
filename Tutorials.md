@@ -24,4 +24,5 @@
 24. [[Skeletal animation and IQM|24. IQM]]
 25. [[Environment probes|25. Environment Probes]]
 26. [[Extra shaders: Rayleigh sky, starfield, water|26. Extra Shaders]]
-27. [[Implementing a custom renderer|26. Custom Renderer]]
+27. [[Adding a loading screen|27. Custom Loading Screen]]
+28. [[Implementing a custom renderer|28. Custom Renderer]]
