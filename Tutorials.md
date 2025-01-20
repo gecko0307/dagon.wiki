@@ -21,3 +21,4 @@
 21. [[Raycasting | 21. Raycasting]]
 22. [[Vehicle Physics | 22. Vehicle Physics]]
 23. [[ImGui | 23. ImGui]]
+24. [[Skeletal animation and IQM | 24. IQM]]
