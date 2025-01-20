@@ -45,3 +45,14 @@ Note that in this example `directionHorizontal` is used instead of `direction`, 
 `character.updateVelocity()` should be called when all the control logics is done. This method applies a velocity change to the rigid body to produce the kinematic movement.
 
 The character's underlying rigid body interacts with other dynamic bodies in the world: the character can walk over boxes, etc. But it will not react to collision impacts from other bodies.
+
+To place the camera, you can make it child of `eCharacter` and place at the character's `eyePoint`:
+
+```d
+override void onUpdate(Time t)
+{
+    characterControls();
+    physicsWorld.update(t.delta);
+    camera.position = character.eyePoint;
+}
+```
