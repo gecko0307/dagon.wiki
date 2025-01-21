@@ -1,12 +1,14 @@
-`diffuse` - diffuse color (albedo). The alpha channel defines surface transparency.
+`baseColorFactor`/`baseColorTexture` - also called diffuse color or albedo. Defines a color of a surface. The alpha channel defines surface transparency for alpha-blended and alpha-clipped materials.
 
 `emission` - self-illumination color.
 
 `energy` - self-illumination brightness.
 
-`roughness` - roughness of a surface.
+`roughnessFactor` - roughness of a surface.
 
-`metallic` - metallicity of a surface.
+`metallicFactor` - metallicity of a surface.
+
+`roughnessMetallicTexture` - combined roughness-metallic texture. Metallicity should be in `R` channel, roughness in `G` channel, as per glTF 2.0 specification. `B` and `A` channels are ingnored, but preserved for future use.
 
 `normal` - per-pixel normal of a surface in tangent space.
 
