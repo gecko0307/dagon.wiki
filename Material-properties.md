@@ -8,7 +8,7 @@
 
 `metallicFactor` - metallicity of a surface.
 
-`roughnessMetallicTexture` - combined roughness-metallic texture. Metallicity should be in `R` channel, roughness in `G` channel, as per glTF 2.0 specification. `B` and `A` channels are ingnored, but preserved for future use.
+`roughnessMetallicTexture` - combined roughness-metallic texture. Roughness should be in `G` channel, metallicity in `B` channel, as per glTF 2.0 specification. `R` and `A` channels are ingnored, but preserved for future use.
 
 `normal` - per-pixel normal of a surface in tangent space.
 
