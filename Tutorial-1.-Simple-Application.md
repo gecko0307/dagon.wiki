@@ -1,5 +1,3 @@
-**Dagon version: >=0.14**
-
 This tutorial will guide you through creating your first Dagon application.
 
 1. Create a new Dub project and run `dub add dagon`.
@@ -84,7 +82,7 @@ void main(string[] args)
 
 You should see something like this:
 
-![](https://www.dropbox.com/s/6j0fujgyor7wjci/app.jpg?raw=1)
+![](https://github.com/gecko0307/dagon/blob/master/doc/tutorials/images/screenshot_tutorial1.jpg?raw=true)
 
 Use left mouse button to rotate the view, right mouse button to translate, and mouse wheel (or LMB+Ctrl) to zoom.
 
