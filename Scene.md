@@ -1,1 +1,45 @@
-Dagon's core logic is based on a concept of a scene. A scene is an incapsulator for assets and game objects (which are called entities) and any custom data logically tied to them. Scene loads assets, allocates entities, configurates them and initiates game loop. Only one scene is active at any given time. Switching an active scene can optionally cause releasing current assets and loading new ones, as you would expect when going from one game level or location to another. But scenes can represent not only levels, they are used for any logical context in a game - a menu, pause screen, options screen, inventory screen, and so on (this doesn't mean you can't make strategy-style GUI that is rendered over a map - scene based approach is just more generic).
+Most user-defined logic happen in `Scene` objects. Each `Scene` stores its own collection of assets (game resources such as models and textures). `Game` object orchestrates scenes and allows to switch them using `Game.setCurrentScene` method, optionally deleting the current running scene from memory. This way, your game doesn't need to preload all of its resources in advance and can be as big as you want—break the game into multiple levels (or zones) and only load a portion of the world at a time.
+
+## Scenes
+
+The way in which scenes are created largely depend on the architecture of the game. For a simple start, you can create a bunch of scenes in your `Game` object's constructor:
+
+```d
+class MyGame: Game
+{
+    MyScene1 scene1;
+    MyScene2 scene2;
+    
+    this(uint w, uint h, bool fullscreen, string title, string[] args)
+    {
+        super(w, h, fullscreen, title, args);
+        
+        scene1 = New!MyScene1(this);
+        scene2 = New!MyScene2(this);
+        setCurrentScene(scene1);
+    }
+}
+
+```
+
+In a more complex scenario, scene creation is deferred to the moment when it is needed, and when the user quits the scene, it is deleted. You should not directly delete the scene while it is running using `Delete` function because there will be no synchronization in that case—use `Game.setCurrentScene` instead. If the optional `releaseCurrent` argument is set to `true`, the current scene will be safely deleted at the next loop iteration:
+
+```d
+class MyScene1: Scene
+{
+    MyGame game;
+    
+    this(MyGame game)
+    {
+        this.game = game;
+    }
+    
+    override void onKeyDown(int key)
+    {
+        if (key == KEY_ESCAPE)
+        {
+            game.setCurrentScene(New!MyScene2(game), true);
+        }
+    }
+}
+```
