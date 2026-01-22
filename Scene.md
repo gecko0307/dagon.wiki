@@ -1,7 +1,5 @@
 Most user-defined logic happen in `Scene` objects. Each `Scene` stores its own collection of assets (game resources such as models and textures). `Game` object orchestrates scenes and allows to switch them using `Game.setCurrentScene` method, optionally deleting the current running scene from memory. This way, your game doesn't need to preload all of its resources in advance and can be as big as you want—break the game into multiple levels (or zones) and only load a portion of the world at a time.
 
-## Scenes
-
 The way in which scenes are created largely depend on the architecture of the game. For a simple start, you can create a bunch of scenes in your `Game` object's constructor:
 
 ```d
