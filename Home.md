@@ -1,7 +1,7 @@
 Dagon is a 3D game engine for D language based on OpenGL 4.3 and SDL2. It features deferred HDR renderer, PBR materials, an event manager, scene manager, asset manager, and entity-component model.
 
 ## Project Goals
-1. Implementing a modern, easy to use, extendable 3D game engine for D. We believe that D is an excellent language for game development and it deserves more attention in this domain.
+1. Providing a modern, easy to use, extendable 3D game engine for D language. We believe that D is an excellent language for game development and it deserves a wider adoption in this domain.
 2. Creating a use case for [dlib](https://github.com/gecko0307/dlib) for educational purposes.
 
 ## The Name
